@@ -8,6 +8,8 @@ Componentes utilizados hasta ahora:
 ⦁	Raspi Camera V 2.1
 
 ![image](https://github.com/jose-creator/Documentation/assets/59126993/fe3e2450-4096-4dca-9f21-3c83ccdfc4e5)
+
+
 Problemas que se buscan solucionar ahora:
 
 Hardware:

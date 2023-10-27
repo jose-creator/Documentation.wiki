@@ -5,6 +5,7 @@ Problemas que se buscan solucionar ahora:
 Hardware:
 
 *Sobrecalentamiento
+
 *Python ocupa el 50% de la cpu
 
 Software:

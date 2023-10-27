@@ -42,6 +42,8 @@ hoy aparte de pasar toda la documentacion a la wiki se investigo y realizo el su
 
 https://docs.opencv.org/4.x/d4/d13/tutorial_py_filtering.html
 
+https://pyimagesearch.com/2021/04/28/opencv-smoothing-and-blurring/
+
 original
 
 ![](https://world-robot-olympiad-association.github.io/future-engineers-gs/img/fe-001-both-roi.png)

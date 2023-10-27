@@ -1,2 +1,3 @@
-Nota: todos los programas de los problemas de opencv están en la carpeta de:
-OP
+Nota: cada zona tiene sus respectivas carpetas(el nombre de la carpeta estará entre paréntesis ()):
+OPENCV ‐ General y Problemas (Opencv)
+Detección de Objetos ‐ Opencv (Object_Tracking)

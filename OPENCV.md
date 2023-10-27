@@ -4,9 +4,11 @@
 
 ### Usos
 
+### Instalación
+
 ### Problemas
 
-## Object Tracking
+## Detección de objetos 
 
 ##  Documentación
 

@@ -35,3 +35,17 @@ Bibliografía del día
 https://www.geeksforgeeks.org/python-thresholding-techniques-using-opencv-set-1-simple-thresholding/ (thresholding)
 
 https://docs.opencv.org/4.x/d3/df2/tutorial_py_basic_ops.html (recorte de imágenes)
+
+27 de Octubre de 2023
+
+hoy aparte de pasar toda la documentacion a la wiki se investigo y realizo el suavizado o 2D de laimagen para mejor reconocimiento de la imagen (smoothing_image.py)
+
+https://docs.opencv.org/4.x/d4/d13/tutorial_py_filtering.html
+
+original
+
+![](https://world-robot-olympiad-association.github.io/future-engineers-gs/img/fe-001-both-roi.png)
+
+suavizado
+
+![](https://world-robot-olympiad-association.github.io/future-engineers-gs/img/fe-001-both-median.png)

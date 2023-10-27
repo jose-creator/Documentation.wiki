@@ -68,7 +68,8 @@ Estuve probando como recortar zonas especificas de la imagen que quiero hasta ah
 Por las dudas, todo es en pixeles
 C = Img[Filas , Columnas]
 
-⦁	Bibliografía del día
-⦁	https://www.geeksforgeeks.org/python-thresholding-techniques-using-opencv-set-1-simple-thresholding/ (thresholding)
+Bibliografía del día
 
-        https://docs.opencv.org/4.x/d3/df2/tutorial_py_basic_ops.html (recorte de imágenes)
+https://www.geeksforgeeks.org/python-thresholding-techniques-using-opencv-set-1-simple-thresholding/ (thresholding)
+
+https://docs.opencv.org/4.x/d3/df2/tutorial_py_basic_ops.html (recorte de imágenes)

@@ -1,1 +1,0 @@
-Nota: todos los programas estan en la carpeta de OPENCV

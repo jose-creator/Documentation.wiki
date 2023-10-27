@@ -11,3 +11,5 @@ Hardware:
 Software:
 
 *Opencv
+
+Todos los tutoriales para el reconocimiento de cámaras estará aquí

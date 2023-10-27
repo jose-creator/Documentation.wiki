@@ -1,3 +1,9 @@
+# Hardware
+
+### Problemas
+
+### Documentación
+
 13 de Octubre de 2023
 
 ![](https://miro.medium.com/v2/resize:fit:1400/1*OI73jf6pITVlOpM6wo6mCg.png)

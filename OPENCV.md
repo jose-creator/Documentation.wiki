@@ -6,6 +6,10 @@
 
 ### Instalación
 
+Opencv se lo puedo instalar en el CMD (símbolo de sistema) o en la terminal de cualquier aplicación de programación con el siguiente comando:
+
+`pip install opencv-python`
+
 ### Problemas
 
 ## Detección de objetos 

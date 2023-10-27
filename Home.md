@@ -12,6 +12,6 @@ Software:
 
 *Opencv
 
-Todos los tutoriales para el reconocimiento de cámaras estará aquí
+Todos los tutoriales para el reconocimiento de objetos estará aquí
 
 https://world-robot-olympiad-association.github.io/future-engineers-gs/p04-cv/

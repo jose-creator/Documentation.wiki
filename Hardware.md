@@ -2,7 +2,8 @@
 
 ## Problemas 
 ### Resueltos
-### No Resueltos
+-
+### No Resueltos o Nuevos
 *Sobrecalentamiento
 
 *Python ocupa el 50% de la cpu

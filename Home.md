@@ -4,9 +4,9 @@ Problemas que se buscan solucionar ahora:
 
 Hardware:
 
-*      Sobrecalentamiento
-*      Python ocupa as de 50% de la cpu
+*Sobrecalentamiento
+*Python ocupa as de 50% de la cpu
 
 Software:
 
-* 	Opencv
+*> > Opencv

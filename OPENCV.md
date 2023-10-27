@@ -16,7 +16,8 @@ no hay mucha diferencia, pero lo utilizó para poder ver que es lo que genera el
 Se encontró información sobre detección de objetos:
 
 https://pyimagesearch.com/2018/07/30/opencv-object-tracking/
-youtube/watch?v=O3b8lVF93jU
+
+[youtube/watch?v=O3b8lVF93jU](https://youtu.be/O3b8lVF93jU?si=sH49dMw-7d-jrKX5)
 
 Del cual por ahora solo se utilizo un filtro para poder captar los objetos en movimiento.
 

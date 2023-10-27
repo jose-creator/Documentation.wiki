@@ -8,7 +8,7 @@
 
 *Python ocupa el 50% de la cpu
 
-### Documentación
+## Documentación
 
 13 de Octubre de 2023
 

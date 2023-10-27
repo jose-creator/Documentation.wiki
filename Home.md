@@ -1,14 +1,11 @@
 # Inicio
 
-Resolver problemas que se presentan e importante, por lo tanto este repositorio lo utilizare para documentar problemas, resolverlos  y también mejorar otras cosas. 
+Este repositorio es para ayudar, informar, solucionar o resolver problemas relacionados con los temas de este mismo:
 
-Problemas que se buscan solucionar:
+## Temas
+### Opencv
 
-Hardware:
-Software:
 
-*Opencv
-
-Todos los tutoriales para el reconocimiento de objetos estará aquí
+### Todos los tutoriales para el reconocimiento de objetos estará aquí
 
 https://world-robot-olympiad-association.github.io/future-engineers-gs/p04-cv/

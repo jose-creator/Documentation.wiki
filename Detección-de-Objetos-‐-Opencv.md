@@ -1,10 +1,5 @@
 6 de Octubre 2023
 
-Para mejorar la velocidad de la cámara:
-
-https://www.educative.io/answers/how-to-capture-a-single-photo-with-webcam-using-opencv-in-python
-no hay mucha diferencia, pero lo utilizó para poder ver que es lo que genera el primer delay, el cual se podría concluir que el delay general aparte del peso del test_camera aunque sea pequeño el peso afectaba un poco  además también afecta el tipo y versión de cámara.
-
 Se encontró información sobre detección de objetos:
 
 https://pyimagesearch.com/2018/07/30/opencv-object-tracking/

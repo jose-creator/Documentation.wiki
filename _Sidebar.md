@@ -1,1 +1,1 @@
-Nota: todos los programas estan en la carpeta de OPENCV
+Nota: todos los programas de los problemas de opencv están en la carpeta de OPENCV

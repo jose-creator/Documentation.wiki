@@ -1,5 +1,7 @@
 13 de Octubre de 2023
 
+![](https://miro.medium.com/v2/resize:fit:1400/1*OI73jf6pITVlOpM6wo6mCg.png)
+
 Problema de bajos fps en la grabación de la cámara al utilizar otras funciones a demás de capturar el video, es el procesamiento de la propia raspberry sus problemas pueden ser, utiliza poca para el programa pero mucha para otras cosas, baja memoria, mala alimentación, sobrecalentamiento. 
 Objetivo de hoy solucionar ese problema.
 El propio python consume mas de 50% de la CPU de la raspberry

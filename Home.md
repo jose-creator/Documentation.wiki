@@ -1,4 +1,4 @@
-Resolver problemas que se presentan e importante, por lo tanto este 8repositorio lo utilizare para documentar problemas, resolverlos  y también mejorar otras cosas. 
+Resolver problemas que se presentan e importante, por lo tanto este repositorio lo utilizare para documentar problemas, resolverlos  y también mejorar otras cosas. 
 Componentes utilizados hasta ahora:
 
 ⦁	Raspberry pi v3 modelo B Vr 2

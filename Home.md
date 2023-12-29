@@ -12,6 +12,10 @@ reacción del robot sobre estos
 
 ![Gif](https://world-robot-olympiad-association.github.io/future-engineers-gs/img/wro2020-fe-POV2-120d.gif)
 
+Lo que no se llego pero aun se quiere llegar
+
+![gif2](https://world-robot-olympiad-association.github.io/future-engineers-gs/img/fe-001-tracking.gif)
+
 ### Todos los tutoriales para el reconocimiento de objetos estará aquí
 
 https://world-robot-olympiad-association.github.io/future-engineers-gs/p04-cv/

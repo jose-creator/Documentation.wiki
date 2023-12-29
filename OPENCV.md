@@ -264,6 +264,4 @@ upper_r=np.array([179,255,255])
 lower_g=np.array([56,36,26]
 upper_g=np.array([88,255,255])
 ```
-cualquier cosa pueden obtener colores a traves de este codigo [track](https://github.com/jose-creator/WRO_IITA_Sa./blob/main/wro2023FE-IITA011/track.py)
-
-del cual moveran las barras para obetener que color quieren que solo se vea, y los tres primero numero los colocaran en upper, y los 3 ultimos en lower
+cualquier cosa pueden obtener colores a traves de este codigo [track](https://github.com/jose-creator/WRO_IITA_Sa./blob/main/wro2023FE-IITA011/track.py) del cual moveran las barras para obetener que color quieren que solo se vea, y los tres primero numero los colocaran en upper, y los 3 ultimos en lower

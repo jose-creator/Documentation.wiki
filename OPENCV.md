@@ -20,8 +20,16 @@ Opencv se lo puedo instalar en el CMD (símbolo de sistema) o en la terminal de 
 
 `pip install opencv-python`
 
-### Primeros Pasos
+### Getting Started
 
+`import cv2 as cv
+
+img = cv.imread(cv.samples.findFile("starry_night.jpg"))
+
+cv.imshow("Display window", img)
+k = cv.waitKey(https://docs.opencv.org/3.4/d7/dfc/group__highgui.html#ga5628525ad33f52eab17feebcfba38bd7)(0)
+if k == ord("s"):
+    cv.imwrite("starry_night.png", img)`
 
 ##  Documentación
 

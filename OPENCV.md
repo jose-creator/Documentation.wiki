@@ -19,6 +19,9 @@ a biblioteca de código abierto que contiene implementaciones que abarcan más d
 Opencv se lo puedo instalar en el CMD (símbolo de sistema) o en la terminal de cualquier aplicación de programación con el siguiente comando:
 
 `pip install opencv-python`
+###Tutoriales
+
+https://docs.opencv.org/4.x/d9/df8/tutorial_root.html
 
 ### Getting Started
 
@@ -26,8 +29,8 @@ Opencv se lo puedo instalar en el CMD (símbolo de sistema) o en la terminal de 
 import cv2 as cv
 
 img = cv.imread(cv.samples.findFile("starry_night.jpg"))
-cv.imshow("Display window", img)
 
+cv.imshow("Display window", img)
 k = cv.waitKey(0)
 
 if k == ord("s"):
@@ -48,8 +51,21 @@ Después de leer la imagen, los datos se almacenarán en un objeto [cv::Mat](htt
 ```python
 img = cv.imread(cv.samples.findFile("starry_night.jpg"))
 ```
+Luego, la imagen se muestra usando una llamada a la función [cv.imshow](https://docs.opencv.org/3.4/d7/dfc/group__highgui.html#ga453d42fe4cb60e5723281a89973ee563) . El primer argumento es el título de la ventana y el segundo argumento es el objeto [cv::Mat](https://docs.opencv.org/3.4/d3/d63/classcv_1_1Mat.html) que se mostrará:
 
+Como queremos que nuestra ventana se muestre hasta que el usuario presione una tecla (de lo contrario, el programa finalizaría demasiado rápido), usamos la función [cv.waitKey](https://docs.opencv.org/3.4/d7/dfc/group__highgui.html#ga5628525ad33f52eab17feebcfba38bd7) cuyo único parámetro es cuánto tiempo debe esperar una entrada del usuario (medida en milisegundos). Cero significa esperar para siempre. El valor de retorno es la tecla que se presionó.
 
+```python
+cv.imshow("Display window", img)
+k = cv.waitKey(0)
+```
+
+Al final, la ventana imagen se escribe en un archivo si la tecla presionada fue la tecla "s". Para esto se llama a la función [cv.imwrite](https://docs.opencv.org/3.4/d4/da8/group__imgcodecs.html#gabbc7ef1aa2edfaa87772f1202d67e0ce) que tiene la ruta del archivo y el objeto [cv::Mat](https://docs.opencv.org/3.4/d3/d63/classcv_1_1Mat.html) como argumento.
+
+```python
+if k == ord("s"):
+    cv.imwrite("starry_night.png", img)
+```
 ##  Documentación
 
 Empezando por el opencv, se tratara de resolver varios problemas y mejorar el programa. El programa utilizaba solo reconocimiento por color. (test_camera.py). El cual el opencv tendría problemas de delay de unos segundos pero con los casi 60 frames por segundos a la hora de mostrar el video en tiempo real, y aun mas agregando otras funciones al programa, de unos 5 segundos y con 10 frames por segundo o menos.

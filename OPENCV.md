@@ -247,3 +247,23 @@ original
 suavizado
 
 ![](https://world-robot-olympiad-association.github.io/future-engineers-gs/img/fe-001-both-median.png)
+
+Domingo 17 de Diciembre
+
+se finalizo el programa de [color](https://github.com/jose-creator/Documentation/blob/main/Opencv/color) del cual este captura objetos a través de 
+colores y les dibuja un recuadro y les obtiene su respectivo centro, dentro del programa estarán todas las partes explicadas.
+
+Aquí están los upper y lower utilizados en el programa para detectar cada color
+
+```python
+#rojo
+lower_r=np.array([150,142,7])   
+upper_r=np.array([179,255,255])
+
+#verde
+lower_g=np.array([56,36,26]
+upper_g=np.array([88,255,255])
+```
+cualquier cosa pueden obtener colores a traves de este codigo [track](https://github.com/jose-creator/WRO_IITA_Sa./blob/main/wro2023FE-IITA011/track.py)
+
+del cual moveran las barras para obetener que color quieren que solo se vea, y los tres primero numero los colocaran en upper, y los 3 ultimos en lower

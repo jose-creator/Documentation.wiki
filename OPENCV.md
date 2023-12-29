@@ -12,8 +12,6 @@ Opencv se lo puedo instalar en el CMD (símbolo de sistema) o en la terminal de 
 
 ### Problemas
 
-## Detección de objetos 
-
 ##  Documentación
 
 Empezando por el opencv, se tratara de resolver varios problemas y mejorar el programa. El programa utilizaba solo reconocimiento por color. (test_camera.py). El cual el opencv tendría problemas de delay de unos segundos pero con los casi 60 frames por segundos a la hora de mostrar el video en tiempo real, y aun mas agregando otras funciones al programa, de unos 5 segundos y con 10 frames por segundo o menos.

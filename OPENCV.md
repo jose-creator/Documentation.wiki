@@ -37,6 +37,7 @@ if k == ord("s"):
     cv.imwrite("starry_night.png", img)
 ```
 ### Explicacion
+
 Como primer paso, se importa la biblioteca Python OpenCV. La forma correcta de hacerlo es asignarle adicionalmente el nombre cv , que se utiliza a continuación para hacer referencia a la biblioteca.
 ```python
 import cv2 as cv

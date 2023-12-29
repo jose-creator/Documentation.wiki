@@ -22,16 +22,33 @@ Opencv se lo puedo instalar en el CMD (símbolo de sistema) o en la terminal de 
 
 ### Getting Started
 
-`
+```python
 import cv2 as cv
 
 img = cv.imread(cv.samples.findFile("starry_night.jpg"))
-
 cv.imshow("Display window", img)
+
 k = cv.waitKey(0)
+
 if k == ord("s"):
     cv.imwrite("starry_night.png", img)
-`
+```
+###Explicacion del punto anterior
+Como primer paso, se importa la biblioteca Python OpenCV. La forma correcta de hacerlo es asignarle adicionalmente el nombre cv , que se utiliza a continuación para hacer referencia a la biblioteca.
+```python
+import cv2 as cv
+```
+Ahora, analicemos el código principal. Como primer paso, leemos la imagen "starry_night.jpg" de las muestras de OpenCV. Para hacerlo, una llamada a la función [cv.imread](https://docs.opencv.org/3.4/d4/da8/group__imgcodecs.html#ga288b8b3da0892bd651fce07b3bbd3a56) carga la imagen usando la ruta del archivo especificada por el primer argumento. El segundo argumento es opcional y especifica el formato en el que queremos la imagen. Esto podría ser:
+
+* IMREAD_COLOR carga la imagen en formato BGR de 8 bits. Este es el valor predeterminado que se utiliza aquí.
+* IMREAD_UNCHANGED carga la imagen tal cual (incluido el canal alfa si está presente)
+* IMREAD_GRAYSCALE carga la imagen como de intensidad
+
+Después de leer la imagen, los datos se almacenarán en un objeto [cv::Mat](https://docs.opencv.org/3.4/d3/d63/classcv_1_1Mat.html):
+```python
+img = cv.imread(cv.samples.findFile("starry_night.jpg"))
+```
+
 
 ##  Documentación
 

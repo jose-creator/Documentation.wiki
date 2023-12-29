@@ -7,8 +7,6 @@ a biblioteca de código abierto que contiene implementaciones que abarcan más d
 
 **Algunos de los usos posibles**
 
-***
-
 * Reconocimiento facial
 * Reconocimiento de gestos
 * Detección de objetos
@@ -22,7 +20,8 @@ Opencv se lo puedo instalar en el CMD (símbolo de sistema) o en la terminal de 
 
 `pip install opencv-python`
 
-### Problemas
+### Primeros Pasos
+
 
 ##  Documentación
 
